@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on My New Hugo Project</title>
+		<link>/posts/</link>
+		<description>Recent content in Posts on My New Hugo Project</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 16 Jul 2026 11:29:57 +0800</lastBuildDate>
+		
+			<atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>First_blog</title>
+				<link>/posts/first_blog/</link>
+				<pubDate>Thu, 16 Jul 2026 11:29:57 +0800</pubDate>
+				<guid>/posts/first_blog/</guid>
+				<description>&lt;p&gt;这是我的第一篇博客文章！通过 Hugo 搭建，即将托管到 GitHub Pages。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
